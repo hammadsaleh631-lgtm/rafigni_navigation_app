@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rafigni - Search Results</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#006b63",
+              "on-primary": "#fff0e7",
+              "surface": "#f7f6f5",
+              "surface-container-highest": "#dcdddc",
+              "on-surface-variant": "#5b5c5b",
+              "on-primary-container": "#5d2e00",
+              "tertiary-container": "#77feee",
+              "on-background": "#2e2f2f",
+              "tertiary-fixed": "#77feee",
+              "on-primary-fixed": "#3e1d00",
+              "on-secondary-fixed": "#014931",
+              "secondary-dim": "#1b5a40",
+              "outline": "#767776",
+              "secondary-fixed": "#b1f0ce",
+              "secondary-container": "#b1f0ce",
+              "tertiary-dim": "#005a53",
+              "surface-dim": "#d4d4d4",
+              "surface-tint": "#8a4b11",
+              "on-surface": "#2e2f2f",
+              "secondary-fixed-dim": "#a3e2c0",
+              "error": "#b02500",
+              "inverse-surface": "#0d0e0e",
+              "surface-container": "#e8e8e7",
+              "primary-container": "#ffab69",
+              "surface-bright": "#f7f6f5",
+              "inverse-primary": "#ffab69",
+              "surface-container-high": "#e2e2e1",
+              "tertiary": "#00675f",
+              "tertiary-fixed-dim": "#67efe0",
+              "primary-fixed": "#ffab69",
+              "on-tertiary-fixed": "#004c45",
+              "on-secondary-container": "#1d5c42",
+              "outline-variant": "#adadac",
+              "on-tertiary-container": "#006058",
+              "error-dim": "#b92902",
+              "primary-dim": "#7b4003",
+              "error-container": "#f95630",
+              "on-primary-fixed-variant": "#6a3500",
+              "on-secondary-fixed-variant": "#29664c",
+              "primary": "#8a4b11",
+              "surface-container-low": "#f1f1f0",
+              "inverse-on-surface": "#9d9d9c",
+              "on-error-container": "#520c00",
+              "on-error": "#ffefec",
+              "on-tertiary": "#bffff5",
+              "on-secondary": "#c8ffe0",
+              "surface-container-lowest": "#ffffff",
+              "secondary": "#29664c",
+              "primary-fixed-dim": "#ef9e5d",
+              "background": "#f7f6f5",
+              "surface-variant": "#dcdddc"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .headline-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .mesh-gradient {
+            background-color: #f7f6f5;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(244, 162, 97, 0.05) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(46, 196, 182, 0.05) 0px, transparent 50%),
+                radial-gradient(at 50% 100%, rgba(255, 209, 102, 0.05) 0px, transparent 50%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="mesh-gradient min-h-screen text-on-surface pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-sm shadow-orange-500/10">
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-white/20 transition-all active:scale-95 duration-200 text-slate-500">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex flex-col">
+<h1 class="text-xl font-black tracking-tighter text-orange-600 dark:text-orange-400 drop-shadow-[0_0_8px_rgba(244,162,97,0.4)] headline-font">Rafigni</h1>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Search Results</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-low text-slate-600 hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+</button>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-orange-200">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="portrait of a young professional man with a friendly smile, clean background, high quality studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa9LOZOUACvRWC_aJNRTUUFzKx1ANBHYio11x_NyjnPNnY28mwVzGvZyWzBeq2zy0n00HKQ5cPhND0j-nkCgr4-RhW_p7gIoHbUySC0hezPqeTkLnxIcjvL9kW3NgQrN3LSmubsagbVDg2RWxR3jOxHzpuQVhDxAseSSfYGguwH8EZ4cGHa-1xqBgs-67OqAM0NkP6GvdzYRzlQ_JwF5V4aNp7oafWJEku4FxY413AbqHZFqsrs5iz_vuMK4KwotEDcyqWlb9MgdG6"/>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto space-y-8">
+<!-- Search Context -->
+<section class="flex flex-col gap-2">
+<div class="flex items-baseline gap-2">
+<h2 class="text-3xl font-extrabold headline-font tracking-tight text-on-surface">Algiers to Oran</h2>
+<span class="text-primary font-bold text-sm">12 Rides</span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium">Today, 24 Oct • 2 passengers</p>
+</section>
+<!-- Search Results Grid/List -->
+<section class="space-y-6">
+<!-- Ride Card 1 -->
+<div class="bg-surface-container-lowest rounded-lg p-6 shadow-[0_20px_40px_rgba(244,162,97,0.08)] relative overflow-hidden group border border-white/40">
+<div class="flex justify-between items-start mb-6">
+<div class="flex gap-4 items-center">
+<div class="relative">
+<img class="w-14 h-14 rounded-full object-cover border-2 border-orange-100 shadow-md" data-alt="Close up portrait of a smiling woman in professional attire, warm natural lighting, blurred outdoor background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMJVEvgg1lydRHPsNkywFZVLNufK1vWdOyZ1wa-FykdiE4JhCDI1-fJDxon9LgtCzkhDb0fGpDFX859Q2C3qqbwbp55GNvqFpHVre1lTh7g79h7rAaTv10qbpK7OUhfMxKYDQa5hud3yhl6-cZx0eu5_DMauMXOifOYBTDq97cQmEK1OdCV8xZoe1VsG5MLFRyLQ4JhYBRM15ueKLUZ7FEDyhoz5XwDz3SZmJdGXz4BEswFIH4_tNSN_JKBsAoqiqGYPHRYnDVVNbg"/>
+<div class="absolute -bottom-1 -right-1 bg-blue-500 text-white rounded-full p-0.5 border-2 border-white">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface">Sarah K.</h3>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-orange-400 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface">4.9</span>
+<span class="text-xs text-on-surface-variant">(128 reviews)</span>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-[#F4A261] to-[#FFD166] px-5 py-2 rounded-full shadow-lg shadow-orange-500/20">
+<span class="text-white font-black text-lg headline-font">2,400 DA</span>
+</div>
+</div>
+<!-- Route Visualizer -->
+<div class="flex items-center justify-between gap-4 mb-6 bg-surface-container-low/50 rounded-xl p-4">
+<div class="flex flex-col">
+<span class="text-xs font-bold uppercase tracking-tighter text-slate-400">Departure</span>
+<span class="font-bold text-on-surface">08:30 AM</span>
+</div>
+<div class="flex-1 flex items-center gap-2 px-2">
+<div class="h-[2px] flex-1 bg-gradient-to-r from-orange-400 to-teal-400 relative">
+<span class="material-symbols-outlined absolute left-1/2 -top-3 -translate-x-1/2 text-orange-500 bg-surface-container-low rounded-full px-1 text-sm">directions_car</span>
+</div>
+<span class="text-[10px] font-bold text-teal-600 whitespace-nowrap bg-teal-50 px-2 py-0.5 rounded-full">4h 15m</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="text-xs font-bold uppercase tracking-tighter text-slate-400">Arrival</span>
+<span class="font-bold text-on-surface">12:45 PM</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1.5 text-on-secondary-container bg-secondary-container/30 px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">event_seat</span>
+<span class="text-xs font-bold">3 seats left</span>
+</div>
+<div class="flex items-center gap-1.5 text-slate-500">
+<span class="material-symbols-outlined text-sm">luggage</span>
+<span class="text-xs font-semibold">Medium luggage</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-orange-400 transition-colors">chevron_right</span>
+</div>
+</div>
+<!-- Ride Card 2 -->
+<div class="bg-surface-container-lowest rounded-lg p-6 shadow-[0_20px_40px_rgba(46,196,182,0.06)] relative overflow-hidden group border border-white/40">
+<div class="flex justify-between items-start mb-6">
+<div class="flex gap-4 items-center">
+<div class="relative">
+<img class="w-14 h-14 rounded-full object-cover border-2 border-teal-100 shadow-md" data-alt="Portrait of a young man with beard, neutral expression, soft daylight, urban minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa_eIVf9djTDRC3bD1GuHFIARCvfhObU7iAONqVwvjp9ohCQbxswptefX8bUpBWquaISpJALz-7NoKnWCKOarPUmtPSiW2wKsKFLlwJRdRRc6AD0PzBLWCdfS9M0FYyENQtFXFoen38JAnotdKZ8pxdtxV-aS3_GqC_TQhfoS9t6yo-64XSqSYoOL6Qp0_NNpRpSY3Xbb3HNTdCUJimzpuRZx6lAq-l9CdwXnArSwVkamja9IKIh86aGXeQeePFfAp7zGXvJh9kvlD"/>
+<div class="absolute -bottom-1 -right-1 bg-blue-500 text-white rounded-full p-0.5 border-2 border-white">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface">Karim M.</h3>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-orange-400 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface">4.7</span>
+<span class="text-xs text-on-surface-variant">(42 reviews)</span>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-[#F4A261] to-[#FFD166] px-5 py-2 rounded-full shadow-lg shadow-orange-500/20">
+<span class="text-white font-black text-lg headline-font">2,100 DA</span>
+</div>
+</div>
+<!-- Route Visualizer -->
+<div class="flex items-center justify-between gap-4 mb-6 bg-surface-container-low/50 rounded-xl p-4">
+<div class="flex flex-col">
+<span class="text-xs font-bold uppercase tracking-tighter text-slate-400">Departure</span>
+<span class="font-bold text-on-surface">10:00 AM</span>
+</div>
+<div class="flex-1 flex items-center gap-2 px-2">
+<div class="h-[2px] flex-1 bg-gradient-to-r from-orange-400 to-teal-400 relative">
+<span class="material-symbols-outlined absolute left-1/2 -top-3 -translate-x-1/2 text-teal-600 bg-surface-container-low rounded-full px-1 text-sm">directions_car</span>
+</div>
+<span class="text-[10px] font-bold text-teal-600 whitespace-nowrap bg-teal-50 px-2 py-0.5 rounded-full">4h 00m</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="text-xs font-bold uppercase tracking-tighter text-slate-400">Arrival</span>
+<span class="font-bold text-on-surface">02:00 PM</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1.5 text-on-secondary-container bg-secondary-container/30 px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">event_seat</span>
+<span class="text-xs font-bold">1 seat left</span>
+</div>
+<div class="flex items-center gap-1.5 text-slate-500">
+<span class="material-symbols-outlined text-sm">ac_unit</span>
+<span class="text-xs font-semibold">AC Included</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-orange-400 transition-colors">chevron_right</span>
+</div>
+</div>
+<!-- Ride Card 3 (Premium variant) -->
+<div class="bg-white rounded-lg p-6 shadow-[0_30px_60px_rgba(0,0,0,0.06)] relative overflow-hidden group border-2 border-orange-100/50">
+<div class="absolute top-0 right-0">
+<div class="bg-orange-500 text-white text-[10px] font-black px-4 py-1 rounded-bl-xl uppercase tracking-widest headline-font">Rafigni Choice</div>
+</div>
+<div class="flex justify-between items-start mb-6">
+<div class="flex gap-4 items-center">
+<div class="relative">
+<img class="w-14 h-14 rounded-full object-cover border-2 border-orange-400 shadow-lg" data-alt="Close up of a woman with red hair looking thoughtfully to the side, soft focus background, natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfYEMi-xTNBYyh_RlSWWeTl_-perV0VtP0Rmp2gXh-ocyUWvuUQ72PuMJHSFdktU7-3hdFrub6CDoyIMi5BZGrbLl2xomwrvT_g3xHosSqDZPZ37aOyktU1vLnYLcly9AAXKLIjxUm5f9rOawKKAC1MwVV1nm_32uzxkB1jJcmrGKxPEU5ErN0Ysr03ggLZoQRlgN3V0U1xfiv9QCRx5kggfNTmrceBJwFR4MJQcxG7Bj2_q-bjq7pw1rpvrlZFPrfJT5rOlxlzG-M"/>
+<div class="absolute -bottom-1 -right-1 bg-blue-500 text-white rounded-full p-0.5 border-2 border-white">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div>
+<h3 class="font-bold text-lg text-on-surface">Amira R.</h3>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-orange-400 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs font-bold text-on-surface">5.0</span>
+<span class="text-xs text-on-surface-variant">(312 reviews)</span>
+</div>
+</div>
+</div>
+<div class="bg-gradient-to-br from-[#F4A261] to-[#FFD166] px-5 py-2 rounded-full shadow-lg shadow-orange-500/20">
+<span class="text-white font-black text-lg headline-font">3,000 DA</span>
+</div>
+</div>
+<!-- Route Visualizer -->
+<div class="flex items-center justify-between gap-4 mb-6 bg-surface/80 backdrop-blur rounded-xl p-4 border border-orange-50/50">
+<div class="flex flex-col">
+<span class="text-xs font-bold uppercase tracking-tighter text-slate-400">Departure</span>
+<span class="font-bold text-on-surface">03:15 PM</span>
+</div>
+<div class="flex-1 flex items-center gap-2 px-2">
+<div class="h-[2px] flex-1 bg-gradient-to-r from-orange-400 to-teal-400 relative">
+<span class="material-symbols-outlined absolute left-1/2 -top-3 -translate-x-1/2 text-orange-500 bg-white rounded-full px-1 text-sm">bolt</span>
+</div>
+<span class="text-[10px] font-bold text-teal-600 whitespace-nowrap bg-teal-50 px-2 py-0.5 rounded-full">3h 50m</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="text-xs font-bold uppercase tracking-tighter text-slate-400">Arrival</span>
+<span class="font-bold text-on-surface">07:05 PM</span>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1.5 text-on-secondary-container bg-secondary-container/30 px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">event_seat</span>
+<span class="text-xs font-bold">2 seats left</span>
+</div>
+<div class="flex items-center gap-1.5 text-orange-600">
+<span class="material-symbols-outlined text-sm">shield</span>
+<span class="text-xs font-semibold">Premium SUV</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-orange-400 transition-colors">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-around items-center px-4 md:hidden">
+<div class="flex justify-around items-center w-[92%] max-w-md mx-auto bg-white/80 dark:bg-slate-900/80 backdrop-blur-2xl rounded-lg py-3 shadow-[0_20px_50px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#F4A261] to-[#FFD166] text-white rounded-full px-6 py-2 shadow-lg shadow-orange-500/30 active:scale-90 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-[11px] font-semibold headline-font">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:text-orange-400 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="directions_car">directions_car</span>
+<span class="text-[11px] font-semibold headline-font">My Rides</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:text-orange-400 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="text-[11px] font-semibold headline-font">Inbox</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-4 py-2 hover:text-orange-400 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+<span class="text-[11px] font-semibold headline-font">Profile</span>
+</a>
+</div>
+</nav>
+<!-- Web Navigation (hidden on mobile) -->
+<nav class="hidden md:flex fixed top-0 left-0 right-0 justify-center z-[60] py-6 pointer-events-none">
+<div class="flex items-center gap-8 bg-white/70 backdrop-blur-xl px-12 py-3 rounded-full shadow-xl pointer-events-auto">
+<a class="text-orange-600 dark:text-orange-400 font-bold headline-font" href="#">Explore</a>
+<a class="text-slate-500 dark:text-slate-400 font-bold headline-font hover:text-orange-400 transition-all" href="#">My Rides</a>
+<a class="text-slate-500 dark:text-slate-400 font-bold headline-font hover:text-orange-400 transition-all" href="#">Inbox</a>
+<a class="text-slate-500 dark:text-slate-400 font-bold headline-font hover:text-orange-400 transition-all" href="#">Profile</a>
+</div>
+</nav>
+</body></html>

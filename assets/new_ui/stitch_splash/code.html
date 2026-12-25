@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rafigni - High Fidelity Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#006b63",
+              "on-primary": "#fff0e7",
+              "surface": "#f7f6f5",
+              "surface-container-highest": "#dcdddc",
+              "on-surface-variant": "#5b5c5b",
+              "on-primary-container": "#5d2e00",
+              "tertiary-container": "#77feee",
+              "on-background": "#2e2f2f",
+              "tertiary-fixed": "#77feee",
+              "on-primary-fixed": "#3e1d00",
+              "on-secondary-fixed": "#014931",
+              "secondary-dim": "#1b5a40",
+              "outline": "#767776",
+              "secondary-fixed": "#b1f0ce",
+              "secondary-container": "#b1f0ce",
+              "tertiary-dim": "#005a53",
+              "surface-dim": "#d4d4d4",
+              "surface-tint": "#8a4b11",
+              "on-surface": "#2e2f2f",
+              "secondary-fixed-dim": "#a3e2c0",
+              "error": "#b02500",
+              "inverse-surface": "#0d0e0e",
+              "surface-container": "#e8e8e7",
+              "primary-container": "#ffab69",
+              "surface-bright": "#f7f6f5",
+              "inverse-primary": "#ffab69",
+              "surface-container-high": "#e2e2e1",
+              "tertiary": "#00675f",
+              "tertiary-fixed-dim": "#67efe0",
+              "primary-fixed": "#ffab69",
+              "on-tertiary-fixed": "#004c45",
+              "on-secondary-container": "#1d5c42",
+              "outline-variant": "#adadac",
+              "on-tertiary-container": "#006058",
+              "error-dim": "#b92902",
+              "primary-dim": "#7b4003",
+              "error-container": "#f95630",
+              "on-primary-fixed-variant": "#6a3500",
+              "on-secondary-fixed-variant": "#29664c",
+              "primary": "#8a4b11",
+              "surface-container-low": "#f1f1f0",
+              "inverse-on-surface": "#9d9d9c",
+              "on-error-container": "#520c00",
+              "on-error": "#ffefec",
+              "on-tertiary": "#bffff5",
+              "on-secondary": "#c8ffe0",
+              "surface-container-lowest": "#ffffff",
+              "secondary": "#29664c",
+              "primary-fixed-dim": "#ef9e5d",
+              "background": "#f7f6f5",
+              "surface-variant": "#dcdddc"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .gradient-sahara {
+        background: linear-gradient(135deg, #F4A261 0%, #E76F51 100%);
+      }
+      .gradient-mediterranean {
+        background: linear-gradient(135deg, #2EC4B6 0%, #3A86FF 100%);
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(20px);
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface overflow-x-hidden">
+<!-- SPLASH SCREEN SECTION (Simulated as a viewport container) -->
+<section class="relative h-screen w-full flex items-center justify-center gradient-sahara overflow-hidden">
+<!-- Abstract Cultural Geometry Overlays -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 100 100">
+<pattern height="10" id="grid" patternunits="userSpaceOnUse" width="10">
+<path d="M 10 0 L 0 0 0 10" fill="none" stroke="white" stroke-width="0.5"></path>
+</pattern>
+<rect fill="url(#grid)" height="100" width="100"></rect>
+</svg>
+</div>
+<!-- Logo Content -->
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-32 h-32 rounded-full bg-white/20 backdrop-blur-3xl flex items-center justify-center mb-6 shadow-[0_0_50px_rgba(255,255,255,0.3)]">
+<span class="material-symbols-outlined text-6xl text-white" style="font-variation-settings: 'FILL' 1;">explore</span>
+</div>
+<h1 class="font-headline text-6xl font-extrabold text-white tracking-tighter drop-shadow-xl">Rafigni</h1>
+<p class="font-body text-white/80 mt-4 tracking-widest uppercase text-xs font-bold">Discover Algeria</p>
+</div>
+<!-- Scroll Indicator / Prompt -->
+<div class="absolute bottom-12 flex flex-col items-center text-white/60 animate-bounce">
+<span class="text-xs font-bold mb-2">SCROLL TO START</span>
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</section>
+<!-- ONBOARDING FLOW -->
+<main class="relative bg-surface">
+<!-- STEP 1: DESERT DUNES -->
+<section class="min-h-screen flex flex-col items-center justify-center px-6 py-20">
+<div class="w-full max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1">
+<span class="inline-block px-4 py-1 rounded-full bg-primary-container/20 text-primary font-bold text-xs mb-6 tracking-wider uppercase">01. Adventure</span>
+<h2 class="font-headline text-5xl md:text-7xl font-extrabold text-on-background leading-none tracking-tighter mb-8">
+                        The Sahara <br/> <span class="text-primary">Awaits.</span>
+</h2>
+<p class="text-lg text-on-surface-variant max-w-md mb-10 leading-relaxed">
+                        Journey deep into the golden heart of the Tassili n'Ajjer. Experience the silence of the dunes and the magic of starlit desert nights.
+                    </p>
+<div class="flex items-center gap-4">
+<button class="gradient-sahara text-white font-bold px-10 py-5 rounded-full shadow-lg shadow-orange-500/30 flex items-center gap-3 active:scale-95 transition-transform">
+                            Next Journey
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="order-1 md:order-2 relative">
+<div class="absolute -inset-4 gradient-sahara opacity-20 blur-3xl rounded-full"></div>
+<div class="relative aspect-square rounded-lg overflow-hidden shadow-2xl">
+<img alt="Sahara Dunes" class="w-full h-full object-cover" data-alt="Wide shot of rolling golden sand dunes in the Sahara desert at sunset with deep orange and purple sky and soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcMdUcUQcQK7YhRzEVV1757mNbmR84pUZrdPcay20d2daDeus-IQKsT6MMLTKoqZrMmuAdR8Kc079Fh-j0aHkjcFLC8BS7JUQ8JIhrVVhQJ-wV-gGAG6jdaomMs77ANJxvBCmNTRmWTJ8Nu-Q0aoo-OwVq5EzzQ7hGOC6Hs8CueQIcvOxnMiyZ2ukh-t5hzL4qqoDxm3OhbtGGY0y9wlhqPiGnzW8x5Ff3e4wyg5bH-lGEg7TUXEtRrML-U4Qlik3rJnrzYcSoO3_R"/>
+</div>
+</div>
+</div>
+</section>
+<!-- STEP 2: MEDITERRANEAN COAST -->
+<section class="min-h-screen flex flex-col items-center justify-center px-6 py-20 bg-surface-container-low">
+<div class="w-full max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="relative">
+<div class="absolute -inset-4 gradient-mediterranean opacity-20 blur-3xl rounded-full"></div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden shadow-2xl">
+<img alt="Mediterranean Coast" class="w-full h-full object-cover" data-alt="Stunning aerial view of the turquoise Algerian Mediterranean coastline with rugged white cliffs and crystal clear deep blue water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbiMkLUV1HKT8WLrYRuJA9z6nU_lSvJUd4875UEoim_yrM1YfvBZbvvS3uoVJLbKvwQeTdYQdcgS9T8I2gnaODPSs9CHF1FvloECrM4VSBPTAVqU6yznjzkwXdAf-wc_3fkqJkFc3I4xiCQNzk3oxnvkQLUNsYjbuuqea32eAMZyOIT5FQGhD5azd2OsR7cYDGu3oRnYX7OrYWHHrCqhWaK_Vwe1ZLyeBK1lHY8MkpCpvk-iZ21N9Yk0KEhxXE5FcRY1x6vb6oQvF8"/>
+</div>
+</div>
+<div class="pl-0 md:pl-12">
+<span class="inline-block px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container font-bold text-xs mb-6 tracking-wider uppercase">02. Serenity</span>
+<h2 class="font-headline text-5xl md:text-7xl font-extrabold text-on-background leading-none tracking-tighter mb-8">
+                        Coastline <br/> <span class="text-secondary">Elegance.</span>
+</h2>
+<p class="text-lg text-on-surface-variant max-w-md mb-10 leading-relaxed">
+                        From Algiers to Oran, discover the sapphire waters of the Mediterranean. Boutique stays meet historic French-Algerian architecture.
+                    </p>
+<div class="flex items-center gap-4">
+<button class="gradient-mediterranean text-white font-bold px-10 py-5 rounded-full shadow-lg shadow-blue-500/30 flex items-center gap-3 active:scale-95 transition-transform">
+                            Final Step
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- STEP 3: CULTURAL BENTO GRID -->
+<section class="min-h-screen flex flex-col items-center justify-center px-6 py-20">
+<div class="w-full max-w-5xl text-center mb-16">
+<span class="inline-block px-4 py-1 rounded-full bg-tertiary-container text-on-tertiary-container font-bold text-xs mb-6 tracking-wider uppercase">03. Culture</span>
+<h2 class="font-headline text-5xl md:text-8xl font-extrabold text-on-background leading-tight tracking-tighter mb-4">
+                    Your Personal <span class="text-primary italic">Oasis.</span>
+</h2>
+<p class="text-xl text-on-surface-variant max-w-2xl mx-auto">
+                    We've curated the finest experiences Algeria has to offer. Authentic, premium, and entirely yours.
+                </p>
+</div>
+<!-- Bento Grid Illustration -->
+<div class="w-full max-w-5xl grid grid-cols-12 gap-6 auto-rows-[180px]">
+<div class="col-span-12 md:col-span-8 row-span-2 rounded-lg overflow-hidden relative shadow-xl">
+<img alt="Historic Casbah" class="w-full h-full object-cover" data-alt="Close up of ornate blue and white tile work in a traditional Algerian palace courtyard with intricate geometric patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDYDECOvQgQ_1E7vktWeu2OlNif53miXS11rEVcsRi4zrzUB38MXRV1RsA38EzY8XZPHh6XvcWjM2sWuKolOrN-pJfQ3M9G0c78ipZmYsOOexf87O-z7-sUYNTSh2kPcgCJeyVkUb9hkzUT8DDYLDDmYIHpcnYnJaz691pIQPV5bzaagAiVmxn8sjYM3Ua5f_OibemQcTh4ztwIOAfkIot3fbrk9ubIZkg5wNIg56dj1-S0kslNbFMlPAyUpRmHRpbd4v3H7CUJqmB"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
+<p class="text-white font-bold text-2xl font-headline">The Casbah Heritage</p>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 row-span-1 rounded-lg bg-primary-container/10 flex flex-col justify-center p-8 border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">verified_user</span>
+<h3 class="font-headline font-bold text-xl text-primary">Safe Travels</h3>
+<p class="text-sm text-on-surface-variant mt-2">Verified local guides for every expedition.</p>
+</div>
+<div class="col-span-12 md:col-span-4 row-span-2 rounded-lg overflow-hidden shadow-xl">
+<img alt="Algerian Tea" class="w-full h-full object-cover" data-alt="Traditional Algerian mint tea being poured into a small glass with steam rising, warm indoor lighting with copper plates" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2-Aj4XIlAlV1Nuwgx4zu7iuEexacWyPbVSq1MCLW4qIKA04C5OYuMCtQ8p4aWr7zLpnVatw0Z0qQmbxDJILi_OJrQeuwhdDFs6XRRaEAsRHnMl7BrYcBvuWNgDEmdijpWW4NuQqfccy0F7iKAMqph-OVWCFQHtpxA8tvSEc7LdMNsySE4TcMGSCWv_74nKPNli57CX6Eop9ET8DkrHK8W5qz8B32LHKy0iFacZe1w2XBB97VdcZw1Uto9fbP4_XnwJADTghE5PSCN"/>
+</div>
+<div class="col-span-12 md:col-span-4 row-span-1 rounded-lg gradient-sahara p-8 text-white flex flex-col justify-end shadow-lg shadow-orange-500/20">
+<p class="font-headline font-extrabold text-3xl">Ready?</p>
+</div>
+</div>
+<div class="mt-20">
+<button class="bg-on-background text-surface font-headline font-extrabold px-16 py-6 rounded-full text-xl shadow-2xl hover:scale-105 active:scale-95 transition-all">
+                    Enter the Oasis
+                </button>
+<button class="block mx-auto mt-6 text-on-surface-variant font-bold text-sm tracking-widest uppercase hover:text-primary transition-colors">
+                    Skip Onboarding
+                </button>
+</div>
+</section>
+</main>
+<!-- FLOATING SHELL (Suppressed based on transactional/onboarding rules but keeping visual hierarchy consistent with Brand Anchors) -->
+<!-- Navigation is hidden here as per the "Task-Focused" rule of the prompt -->
+<!-- CUSTOM GRADIENT MESH BACKGROUND (Subtle global detail) -->
+<div class="fixed inset-0 -z-10 pointer-events-none opacity-40">
+<div class="absolute top-0 right-0 w-[800px] h-[800px] bg-primary-container/10 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-secondary-container/10 blur-[100px] rounded-full"></div>
+</div>
+</body></html>
